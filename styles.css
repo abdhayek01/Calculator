@@ -1,0 +1,57 @@
+:root{
+  --bg: #ececec;       
+  --card: #2f2f32;     
+  --screen: #3b3b40;   
+  --txt: #ffffff;     
+  --num: #4a4a4f;     
+  --op:  #f5a623;     
+  --shadow: 0 10px 20px rgba(0,0,0,.2);
+}
+
+
+body{
+  margin:0; background:var(--bg);
+  font-family: system-ui, Arial, sans-serif;
+  display:grid; place-items:center;
+}
+
+.wrap{ padding:12px; }
+.calc{
+  width: 240px; background: var(--card);
+  border-radius: 10px; padding: 10px; box-shadow: var(--shadow);
+}
+
+.display{
+  height: 56px;
+  background: var(--screen);
+  color: var(--txt);
+  font-size: 28px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  text-align: right;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.pad{ display:flex; gap: 10px; margin-top: 10px; }
+.col{ display:flex; flex-direction:column; gap:10px; }
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:10px;
+}
+
+.btn{
+  width: 52px; height: 52px; border-radius: 50%;
+  border: none; cursor: pointer;
+  color: #f1f1f1; font-size: 18px;
+  display:grid; place-items:center;
+}
+
+.ops .btn{ background: var(--op); color:#fff; }
+.grid .btn{ background: var(--num); }
+
+.eq { font-weight: 700; }
+
+.btn:active{ transform: translateY(1px); }
